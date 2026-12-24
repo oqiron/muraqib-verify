@@ -105,9 +105,10 @@ as intact. The fix was written against that reproduction.
 
 ## Distribution status
 
-Version 1.0.0 was published publicly at `github.com/oqiron/muraqib-verify` on **5 August 2026**
-(commit `0a8d96e`). The freshness correction described here was published on **9 August 2026**
-(commit `a0a852e`). The window during which the defect was present in a public release was
+Version 1.0.0 was published publicly at `github.com/oqiron/muraqib-verify` on **5 August 2026**.
+The freshness correction described here was published on **9 August 2026**. Both commits belong to
+the earlier repository; its history restarted at commit `2f9532ad`, tag `v1.1.0`, which holds the
+corrected version 1.1.0. The window during which the defect was present in a public release was
 therefore four days.
 
 OQIRON is aware of no external party who obtained or ran version 1.0.0 during that window, and no
